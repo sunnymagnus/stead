@@ -1,9 +1,8 @@
-def cut_numbers(set : list[int] , ratio : float ) -> tuple[list[int],list[int]] :
-    portion = int(len(set)*ratio)
+def normalize_text(text: str) -> str:
+    """Return text with leading/trailing and repeated whitespace removed.
 
-    return set[:portion],set[portion:]
-
-nums1 , nums2 = cut_numbers([1,2,3,4,5,6],0.5)
-
-print(nums1)
-print(nums2)
+    The function keeps case, punctuation and Unicode characters unchanged.
+    """
+    if not isinstance(text, str):
+        raise TypeError("text must be a string")
+    return " ".join(text.split())

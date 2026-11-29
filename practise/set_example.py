@@ -7,6 +7,9 @@ def rem_duplicates( text : list[str] ,cleaned_words : list = [] ) -> tuple[list[
     working :
         removes all the whitespaces in between each item in text : list[str]
         and adds them to seen and cleaned_words
+        
+    return :
+        returns a set and list of cleaned words
     """
     seen : set = set()
     for item in text :

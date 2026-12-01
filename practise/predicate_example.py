@@ -60,11 +60,6 @@ low_price_products = [
     if product["price"] < 1000
 ]
 
-low_price = lambda x : x["price"]<=1000 
-print(any(
-    low_price for x in products
-))
-
 print("\n6. List Comprehension Predicate:")
 print(low_price_products)
 

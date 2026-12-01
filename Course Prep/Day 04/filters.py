@@ -19,7 +19,7 @@ def make_source_filter(text : str)  -> Callable[[object],bool]:
     if not isinstance(text,str) :
         raise TypeError(f"expected string but got {type(text).__name__}")
     
-    if not text.stirp() :
+    if not text.strip() :
         raise ValueError(" String must not be empty ")
 
     def source_checker(record : object ) -> bool :

@@ -12,9 +12,3 @@ def test_invalid_payment():
     except ValueError as k :
         assert str(k) == "Invalid amount"
 
-def main():
-    print(test_valid_payment())
-    print(test_invalid_payment())
-
-if __name__ == "__main__" :
-    main()

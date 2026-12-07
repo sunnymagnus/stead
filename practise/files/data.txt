@@ -1,0 +1,5 @@
+This is a python file example
+
+line number 2
+
+welcome		to	Files
